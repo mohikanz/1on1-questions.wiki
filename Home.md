@@ -8,7 +8,7 @@
 1. issue用のブランチを切る
     - 例: `feat/jp-301-310`
 2. question.jsonの `questions` の中の `ja_JP` に翻訳を書く
-3. `npm start` して、 README_ja_JP.md を更新する
+3. `npm start` して、 README.ja_JP.md を更新する
 4. `feat/i18n-jp` にプルリクを投げる
     - 適当なレビュアー付けてください
     - わかんなかったら @gimKondo を付けてください
