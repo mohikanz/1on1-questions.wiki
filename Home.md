@@ -7,8 +7,8 @@
     - `日本語訳:301〜310` という感じで
 1. issue用のブランチを切る
     - 例: `feat/jp-301-310`
-2. question.jsonの `questions` の中の `jp` に翻訳を書く
-3. `npm start` して、 README_jp.md を更新する
+2. question.jsonの `questions` の中の `ja_JP` に翻訳を書く
+3. `npm start` して、 README_ja_JP.md を更新する
 4. `feat/i18n-jp` にプルリクを投げる
     - 適当なレビュアー付けてください
     - わかんなかったら @gimKondo を付けてください
